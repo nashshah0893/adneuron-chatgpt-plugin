@@ -1,0 +1,2226 @@
+{
+  "source": "Adneuron MCP server's published tools, December 14, 2026. Informational only: it registers no tools; the live MCP server is the source of truth for schemas, availability, permissions and write behavior.",
+  "tool_count": 370,
+  "tools": [
+    {
+      "tool": "add_amazon_ad",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_amazon_ad_group",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_google_ad",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_google_ad_group",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_google_pmax_asset_group",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_google_shopping_ad_group",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_linkedin_ad",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_linkedin_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_meta_ad",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_meta_ad_set",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_pinterest_ad",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_pinterest_ad_group",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_tiktok_ad",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "add_tiktok_ad_group",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "analyze_google_pmax_search_terms",
+      "platform": "google",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "analyze_google_search_terms",
+      "platform": "google",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "analyze_meta_ad_performance",
+      "platform": "meta",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "browse_meta_targeting",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "check_amazon_product_eligibility",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "check_meta_catalog_readiness",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "compare_platforms",
+      "platform": "shared",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "connect_account",
+      "platform": "shared",
+      "stage": "account_or_admin",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_amazon_budget_rule",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_amazon_portfolio",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_amazon_sb_campaign",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_amazon_sd_campaign",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_amazon_sp_campaign",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_google_conversion_action",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_google_demand_gen_campaign",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_google_display_campaign",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_google_pmax_campaign",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_google_search_campaign",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_google_shared_bid_strategy",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_google_shopping_campaign",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_campaign_group",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_campaign_groups",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_carousel_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_conversation_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_conversion",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_document_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_event_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_image_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_lead_form",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_lead_gen_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_lead_gen_carousel_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_lead_gen_video_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_retargeting_audience",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_text_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_thought_leader_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_linkedin_video_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_meta_carousel_campaign",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_meta_catalog_campaign",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_meta_image_campaign",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_meta_lead_form",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_meta_pixel",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_meta_post_campaign",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_meta_product_set",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_meta_video_campaign",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_pinterest_audience",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_pinterest_carousel_campaign",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_pinterest_catalog_campaign",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_pinterest_catalog_product_group",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_pinterest_conversion_tag",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_pinterest_image_campaign",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_pinterest_lead_form",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_pinterest_pin_campaign",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_pinterest_promotion",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_pinterest_test_lead",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_pinterest_video_campaign",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_tiktok_pixel",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_tiktok_smart_plus_campaign",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_tiktok_test_lead",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "create_tiktok_video_campaign",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "detect_meta_creative_fatigue",
+      "platform": "meta",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "detect_pinterest_creative_fatigue",
+      "platform": "pinterest",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "detect_tiktok_creative_fatigue",
+      "platform": "tiktok",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "discover_meta_assets",
+      "platform": "meta",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "duplicate_linkedin_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "duplicate_meta_campaign",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "duplicate_pinterest_campaign",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "explain_change",
+      "platform": "shared",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "find_linkedin_waste",
+      "platform": "linkedin",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "find_meta_catalog_waste",
+      "platform": "meta",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "find_meta_waste",
+      "platform": "meta",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "find_pinterest_waste",
+      "platform": "pinterest",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "forecast_linkedin_campaign",
+      "platform": "linkedin",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "forecast_pinterest_campaign",
+      "platform": "pinterest",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_ad_copy_context",
+      "platform": "shared",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_ad_performance",
+      "platform": "shared",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_ad_set_performance",
+      "platform": "shared",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_ad_group_details",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_advertised_products",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_bid_recommendations",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_brand_metrics",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_brand_search_terms",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_budget_recommendations",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_budget_usage",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_campaign_details",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_headline_recommendations",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_keyword_recommendations",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_placement_performance",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_purchased_products",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_search_query_performance",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_search_terms",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_store_insights",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_tacos",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_target_performance",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_target_recommendations",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_amazon_total_sales",
+      "platform": "amazon",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_brand_profile",
+      "platform": "shared",
+      "stage": "account_access",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_budget_rebalance_recommendation",
+      "platform": "shared",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_budget_recommendation",
+      "platform": "shared",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_campaign_performance",
+      "platform": "shared",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_connections_status",
+      "platform": "shared",
+      "stage": "account_access",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_ad_assets",
+      "platform": "google",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_ad_group_targeting",
+      "platform": "google",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_ad_policy_violations",
+      "platform": "google",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_campaign_details",
+      "platform": "google",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_campaign_targeting",
+      "platform": "google",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_change_history",
+      "platform": "google",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_conversion_action_performance",
+      "platform": "google",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_keyword_performance",
+      "platform": "google",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_keywords",
+      "platform": "google",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_negative_keyword_lists",
+      "platform": "google",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_pmax_asset_group",
+      "platform": "google",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_pmax_search_themes",
+      "platform": "google",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_recommendations",
+      "platform": "google",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_shopping_product_groups",
+      "platform": "google",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_google_shopping_product_performance",
+      "platform": "google",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_linkedin_audience_estimate",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_linkedin_audience_insights",
+      "platform": "linkedin",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_linkedin_campaign_details",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_linkedin_campaign_group_details",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_linkedin_leads",
+      "platform": "linkedin",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_linkedin_video_status",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_ad_set_learning_status",
+      "platform": "meta",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_ad_set_targeting",
+      "platform": "meta",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_advertiser_identities",
+      "platform": "meta",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_app_performance",
+      "platform": "meta",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_audience_insights",
+      "platform": "meta",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_campaign_details",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_campaign_launch_status",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_catalog_funnel",
+      "platform": "meta",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_catalog_performance",
+      "platform": "meta",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_lead_submissions",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_pixel_stats",
+      "platform": "meta",
+      "stage": "tracking_readiness",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_product_performance",
+      "platform": "meta",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_meta_video_status",
+      "platform": "shared",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_performance_summary",
+      "platform": "shared",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_pinterest_ad_group_details",
+      "platform": "pinterest",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_pinterest_ad_performance",
+      "platform": "pinterest",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_pinterest_ad_preview",
+      "platform": "pinterest",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_pinterest_audience_estimate",
+      "platform": "pinterest",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_pinterest_audience_insights",
+      "platform": "pinterest",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_pinterest_bid_floors",
+      "platform": "pinterest",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_pinterest_campaign_details",
+      "platform": "pinterest",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_pinterest_conversion_tag_stats",
+      "platform": "pinterest",
+      "stage": "tracking_readiness",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_pinterest_keyword_performance",
+      "platform": "pinterest",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_pinterest_lead_submissions",
+      "platform": "pinterest",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_pinterest_product_performance",
+      "platform": "pinterest",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_pinterest_trends",
+      "platform": "pinterest",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_platform_connection_health",
+      "platform": "shared",
+      "stage": "account_access",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_started",
+      "platform": "shared",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_tiktok_ad_group_details",
+      "platform": "tiktok",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_tiktok_ad_performance",
+      "platform": "tiktok",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_tiktok_audience_insights",
+      "platform": "tiktok",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_tiktok_campaign_details",
+      "platform": "tiktok",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_tiktok_lead_submissions",
+      "platform": "tiktok",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "get_usage",
+      "platform": "shared",
+      "stage": "account_access",
+      "mode": "read_only"
+    },
+    {
+      "tool": "link_google_merchant_center",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "list_accessible_customers",
+      "platform": "shared",
+      "stage": "account_access",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_accounts",
+      "platform": "shared",
+      "stage": "account_access",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_amazon_ad_groups",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_amazon_ads",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_amazon_assets",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_amazon_brands",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_amazon_budget_rules",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_amazon_campaigns",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_amazon_portfolios",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_amazon_seller_marketplaces",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_amazon_targets",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_google_ad_groups",
+      "platform": "google",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_google_ads",
+      "platform": "google",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_google_campaigns",
+      "platform": "google",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_google_conversion_actions",
+      "platform": "google",
+      "stage": "tracking_readiness",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_google_conversion_sharing",
+      "platform": "google",
+      "stage": "tracking_readiness",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_google_image_library",
+      "platform": "shared",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_google_merchant_center_links",
+      "platform": "google",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_google_pmax_asset_groups",
+      "platform": "google",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_google_shared_bid_strategies",
+      "platform": "google",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_google_shared_budgets",
+      "platform": "google",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_linkedin_ads",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_linkedin_audiences",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_linkedin_campaign_groups",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_linkedin_campaigns",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_linkedin_conversions",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_linkedin_image_library",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_linkedin_lead_forms",
+      "platform": "linkedin",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_linkedin_pages",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_linkedin_video_library",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_ad_sets",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_ads",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_campaigns",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_catalogs",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_custom_audiences",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_instagram_accounts",
+      "platform": "meta",
+      "stage": "account_access",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_lead_forms",
+      "platform": "meta",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_pages",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_pixels",
+      "platform": "meta",
+      "stage": "tracking_readiness",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_posts",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_product_sets",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_products",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_meta_promotable_apps",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_ad_groups",
+      "platform": "pinterest",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_ads",
+      "platform": "pinterest",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_audiences",
+      "platform": "pinterest",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_boards",
+      "platform": "pinterest",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_campaigns",
+      "platform": "pinterest",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_catalogs",
+      "platform": "pinterest",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_conversion_tags",
+      "platform": "pinterest",
+      "stage": "tracking_readiness",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_image_library",
+      "platform": "pinterest",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_keywords",
+      "platform": "pinterest",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_lead_forms",
+      "platform": "pinterest",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_pins",
+      "platform": "pinterest",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_product_groups",
+      "platform": "pinterest",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_products",
+      "platform": "pinterest",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_promotions",
+      "platform": "pinterest",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_pinterest_video_library",
+      "platform": "pinterest",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_tiktok_ad_groups",
+      "platform": "tiktok",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_tiktok_ads",
+      "platform": "tiktok",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_tiktok_campaigns",
+      "platform": "tiktok",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_tiktok_custom_audiences",
+      "platform": "tiktok",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_tiktok_identities",
+      "platform": "tiktok",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_tiktok_identity_posts",
+      "platform": "tiktok",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_tiktok_image_library",
+      "platform": "tiktok",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_tiktok_lead_forms",
+      "platform": "tiktok",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_tiktok_pixels",
+      "platform": "tiktok",
+      "stage": "tracking_readiness",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_tiktok_saved_audiences",
+      "platform": "tiktok",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_tiktok_video_library",
+      "platform": "tiktok",
+      "stage": "assets",
+      "mode": "read_only"
+    },
+    {
+      "tool": "list_top_performers",
+      "platform": "shared",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "optimize_linkedin_budget",
+      "platform": "linkedin",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "optimize_meta_budget",
+      "platform": "meta",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "optimize_pinterest_budget",
+      "platform": "pinterest",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "optimize_tiktok_budget",
+      "platform": "tiktok",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "pause_amazon_campaign",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "pause_google_campaign",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "pause_linkedin_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "pause_meta_campaign",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "pause_pinterest_campaign",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "pause_tiktok_campaign",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_amazon_ad",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_amazon_ad_group",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_amazon_campaign",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_google_ad",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_google_ad_group",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_google_campaign",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_google_conversion_action",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_google_custom_conversion_goal",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_google_pmax_asset_group",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_linkedin_ad",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_linkedin_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_linkedin_campaign_group",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_linkedin_campaigns",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_meta_ad",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_meta_ad_set",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_meta_campaign",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_pinterest_ad",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_pinterest_ad_group",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_pinterest_campaign",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_pinterest_promotion",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_tiktok_ad",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_tiktok_ad_group",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "remove_tiktok_campaign",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "research_keywords",
+      "platform": "shared",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "research_pinterest_keywords",
+      "platform": "pinterest",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "resume_amazon_campaign",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "resume_google_campaign",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "resume_linkedin_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "resume_meta_campaign",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "resume_pinterest_campaign",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "resume_tiktok_campaign",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "scan_for_waste",
+      "platform": "shared",
+      "stage": "reporting_optimization",
+      "mode": "read_only"
+    },
+    {
+      "tool": "search_amazon_targeting",
+      "platform": "amazon",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "search_google_targeting",
+      "platform": "google",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "search_linkedin_targeting",
+      "platform": "linkedin",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "search_meta_targeting",
+      "platform": "meta",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "search_pinterest_targeting",
+      "platform": "pinterest",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "search_tiktok_targeting",
+      "platform": "tiktok",
+      "stage": "configuration",
+      "mode": "read_only"
+    },
+    {
+      "tool": "select_google_campaign_type",
+      "platform": "shared",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "select_meta_campaign_type",
+      "platform": "meta",
+      "stage": "review_or_discovery",
+      "mode": "read_only"
+    },
+    {
+      "tool": "set_google_campaign_ad_schedule",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "set_google_campaign_frequency_caps",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "set_google_device_bid_adjustments",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "submit_feedback",
+      "platform": "shared",
+      "stage": "account_or_admin",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "sync_account_data",
+      "platform": "shared",
+      "stage": "account_or_admin",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "unlink_google_merchant_center",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_amazon_ad",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_amazon_ad_group",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_amazon_ad_group_targeting",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_amazon_budget_rule",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_amazon_campaign",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_amazon_campaign_targeting",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_amazon_portfolio",
+      "platform": "amazon",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_ad",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_ad_assets",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_ad_group",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_ad_group_display_keywords",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_ad_group_search_keywords",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_ad_group_targeting",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_campaign",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_campaign_conversion_goals",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_campaign_dates",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_campaign_negative_lists",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_campaign_targeting",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_conversion_action",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_negative_keyword_list",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_negative_keywords",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_pmax_asset_group",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_pmax_asset_group_assets",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_pmax_asset_group_products",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_pmax_audience_signals",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_pmax_brand",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_pmax_search_themes",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_recommendation",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_shared_bid_strategy",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_shared_budget",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_google_shopping_product_groups",
+      "platform": "google",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_linkedin_ad",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_linkedin_ads",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_linkedin_campaign",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_linkedin_campaign_group",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_linkedin_campaign_targeting",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_linkedin_campaigns",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_linkedin_conversion",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_linkedin_lead_form",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_meta_ad",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_meta_ad_set",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_meta_ad_set_targeting",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_meta_campaign",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_meta_product_set",
+      "platform": "meta",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_pinterest_ad",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_pinterest_ad_group",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_pinterest_ad_group_keywords",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_pinterest_ad_group_product_groups",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_pinterest_ad_group_targeting",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_pinterest_ad_groups",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_pinterest_ads",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_pinterest_campaign",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_pinterest_catalog_product_group",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_pinterest_lead_form",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_pinterest_negative_keywords",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_pinterest_promotion",
+      "platform": "pinterest",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_tiktok_ad",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_tiktok_ad_group",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_tiktok_ad_group_targeting",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "update_tiktok_campaign",
+      "platform": "tiktok",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_amazon_images",
+      "platform": "amazon",
+      "stage": "assets_approval",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_amazon_video",
+      "platform": "amazon",
+      "stage": "assets_approval",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_google_images",
+      "platform": "google",
+      "stage": "assets_approval",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_linkedin_audience_list",
+      "platform": "linkedin",
+      "stage": "assets_approval",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_linkedin_crm_stages",
+      "platform": "linkedin",
+      "stage": "assets_approval",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_linkedin_document",
+      "platform": "linkedin",
+      "stage": "assets_approval",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_linkedin_images",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_linkedin_video",
+      "platform": "linkedin",
+      "stage": "approved_execution",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_meta_images",
+      "platform": "meta",
+      "stage": "assets_approval",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_pinterest_customer_list",
+      "platform": "pinterest",
+      "stage": "assets_approval",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_pinterest_images",
+      "platform": "pinterest",
+      "stage": "assets_approval",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_pinterest_video",
+      "platform": "pinterest",
+      "stage": "assets_approval",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_tiktok_images",
+      "platform": "tiktok",
+      "stage": "assets_approval",
+      "mode": "write_requires_approval"
+    },
+    {
+      "tool": "upload_tiktok_video",
+      "platform": "tiktok",
+      "stage": "assets_approval",
+      "mode": "write_requires_approval"
+    }
+  ]
+}

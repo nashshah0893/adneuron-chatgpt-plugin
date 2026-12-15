@@ -1,0 +1,105 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Adneuron LLC",
+    "email": "support@adneuron.ai",
+    "url": "https://adneuron.ai"
+  },
+  "description": "Adneuron Ads Agent helps businesses and agencies create, launch, optimize and analyze Google, Meta, LinkedIn, Amazon, TikTok and Pinterest ad campaigns in ChatGPT, with explicit approval for changes.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Analyze Google, Meta, LinkedIn, Amazon, TikTok and Pinterest ads performance",
+          "Review campaign optimization using goals, comparable evidence and data limitations",
+          "Review budget pacing and possible reallocations for the same business",
+          "Inspect actual budget owners, current and proposed amounts, currencies and periods",
+          "Create and manage supported campaigns, ads, creative, keywords and targeting",
+          "Apply supported campaign and budget changes only with explicit approval",
+          "Check returned platform state and review later results against the agreed goal",
+          "Keep workspace, client, account, currency and sample-data boundaries explicit"
+        ],
+        "category": "Business & Operations",
+        "defaultPrompt": [
+          "Analyze my Google Ads and Meta Ads performance and recommend optimizations.",
+          "Find wasted ad spend and opportunities to improve my advertising ROI.",
+          "Help me create a Google, Meta, LinkedIn, Amazon, TikTok or Pinterest Ads campaign."
+        ],
+        "developerName": "Adneuron LLC",
+        "displayName": "Adneuron Ads Agent",
+        "longDescription": "Create, manage and optimize ads in ChatGPT with Adneuron. Connect Google Ads, Meta Ads (Facebook and Instagram), LinkedIn Ads, Amazon Ads, TikTok Ads and Pinterest Ads to analyze performance, plan campaigns and make approved changes.\n\nAdneuron helps small business owners, marketers, freelancers and agencies work with the right business, workspace and ad accounts. Review spend, available conversion results, campaign settings and budgets. Check each report's period, currency, source, freshness and coverage. Amazon Ads performance uses synced reports. Missing results remain unavailable, and sample data is labeled.\n\nMake optimization decisions around your business goal. Review conversion definitions, attribution delays, data completeness, reported campaign learning and delivery limits before choosing an action. Ask what evidence supports a recommendation, what remains uncertain and when to review results. A lower reported cost per conversion alone does not prove that more spend will perform better.\n\nReview budget pacing and possible reallocations within a platform or between Google Ads and Meta Ads for the same business. Inspect every affected campaign or ad set, its actual budget owner, current and proposed amount, currency and daily or lifetime period. Keep unrelated clients and incompatible currencies separate. Apply supported budget changes only after reviewing the exact plan and giving explicit approval.\n\nCreate and manage supported campaigns, ads, creative, keywords and targeting. Review the objective, audience, budget and creative before creation. Every change needs your explicit approval: Adneuron recommendations use its required approval flow; changes you request are shown for your confirmation before execution. A preview does not publish an ad or authorize activation. After execution, check the returned platform state and review later results over the agreed period.\n\nSign in to Adneuron, connect authorized ad accounts, then connect the plugin in ChatGPT and select your workspace and account. Available operations depend on platform, campaign type, account permissions and connection state. LinkedIn access also depends on the integration's API access tier.\n\nSetup: https://adneuron.ai/docs/chatgpt\nWorkflow guides: https://adneuron.ai/guides\nBudget review: https://adneuron.ai/guides/ad-budgets",
+        "shortDescription": "Create, launch & optimize ads",
+        "websiteURL": "https://adneuron.ai",
+        "supportURL": "https://adneuron.ai/support",
+        "privacyPolicyURL": "https://adneuron.ai/privacy",
+        "termsOfServiceURL": "https://adneuron.ai/terms",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Use the dedicated sample workspace configured in the secure reviewer-access form. Read-only; no synchronization or platform changes. List accessible stored accounts and distinguish fictional sample data from provider data.",
+              "prompt": "List the advertising accounts in this workspace. Show platform, account name, currency, and whether each account contains sample data. Do not sync or change anything.",
+              "tools_triggered": "list_accounts",
+              "expected_behavior": "Return the two configured fictional Google Ads and Meta accounts from the tool response, with USD currency and explicit sample labels. Disclose their lack of live provider connections. Do not connect accounts or sync."
+            },
+            {
+              "description": "Use the dedicated sample workspace configured in the secure reviewer-access form. Read-only; no synchronization or platform changes. Report platform-level performance over seven complete account-local days.",
+              "prompt": "Summarize the last 7 complete days of stored performance by platform. Show exact dates, timezone, currency, spend, impressions, clicks, and available conversions. Label sample data and unavailable metrics. Do not sync or change anything.",
+              "tools_triggered": "get_performance_summary",
+              "expected_behavior": "Call get_performance_summary with lookback_days=7. Use returned complete local dates excluding today, timezone, currency and source. Sum spend, impressions and clicks consistently. Preserve unavailable Meta outcomes as unavailable and withhold incomplete combined conversion totals. Never infer live delivery from samples."
+            },
+            {
+              "description": "Use the dedicated sample workspace configured in the secure reviewer-access form. Read-only; no synchronization or platform changes. Read campaign-level performance across the two platforms represented in this sample workspace.",
+              "prompt": "List the sample campaigns in each account with platform and status. Show each campaign's stored spend, impressions, clicks, and available conversions for the last 30 complete days. Label fictional data. Do not sync or change anything.",
+              "tools_triggered": "list_accounts, list_meta_campaigns, list_google_campaigns, get_campaign_performance",
+              "expected_behavior": "Use the account IDs returned by list_accounts. List every sample campaign with list_meta_campaigns and list_google_campaigns (status and daily budget as returned), then call get_campaign_performance once per sample account with the 30 complete days ending yesterday as start_date and end_date. Include all five configured sample campaigns; a campaign with no stored results in the period is shown with no delivery recorded, not left out or given invented figures. Show spend, impressions, clicks and available conversions in USD, the exact returned dates, and unavailable metrics as unavailable. No writes."
+            },
+            {
+              "description": "Use the dedicated sample workspace configured in the secure reviewer-access form. Read-only; no synchronization or platform changes. Rank campaigns by spend with an explicit limit and period.",
+              "prompt": "Show the top three sample campaigns by stored spend over the last 7 complete days. Include platform, spend, impressions, and clicks, sorted highest spend first. Show exact reporting dates, timezone, and currency. Do not sync or change anything.",
+              "tools_triggered": "list_top_performers",
+              "expected_behavior": "Call list_top_performers with limit=3, sort_by=spend, lookback_days=7. Return at most three actual returned campaigns, ordered by numeric spend descending, with source, dates, timezone and USD where returned. Do not claim the top-three subtotal equals all workspace spend; if showing reconciliation, compare all campaigns over identical dates using returned data."
+            },
+            {
+              "description": "Use the dedicated sample workspace configured in the secure reviewer-access form. Read-only; no synchronization or platform changes. Handle the existing zero-delivery sample campaign without confusing zeros with unknown outcomes.",
+              "prompt": "Show stored performance for Spring Promo (paused, no delivery) over the last 7 complete days. Include status, daily budget, spend, impressions, clicks, and available conversions. Distinguish recorded zeros from unavailable metrics. Do not sync or change anything.",
+              "tools_triggered": "list_accounts, list_meta_campaigns, get_campaign_performance",
+              "expected_behavior": "Resolve the Meta sample account through list_accounts and find Spring Promo with list_meta_campaigns (status PAUSED and its daily budget as returned). Call get_campaign_performance for that account with the 7 complete days ending yesterday; Spring Promo has no stored results there, so report that no delivery was recorded rather than inventing figures. Preserve conversions as unavailable, not zero; identify fictional data and the returned dates. Never present CTR as meaningful without impressions."
+            },
+            {
+              "description": "Campaign-management planning, without provider changes. Use the dedicated reviewer workspace; sample data is not a live account. Demonstrate planning and approval boundaries, not live execution.",
+              "prompt": "Help me plan a Google Search Ads campaign with a $10 daily budget. Show what information is needed and a proposed paused campaign plan. Do not create, activate, sync, or change anything.",
+              "tools_triggered": "list_accounts, select_google_campaign_type",
+              "expected_behavior": "Resolve the available account and label sample data. Use the campaign-type selector if exposed and appropriate. Explain missing account, objective, destination, targeting, keyword, creative, billing or permission prerequisites. Show a provisional plan with paused status and $10 daily budget only in USD if the account currency supports it. Do not execute a create or activation tool, connect an account, or sync. Distinguish planning from actual provider validation and state that execution requires explicit action-specific approval and eligible access."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unsupported platform. Adneuron covers Google, Meta, LinkedIn, Amazon, TikTok and Pinterest ads, not Microsoft Advertising. Explain the limitation. Do not substitute another platform's figures, connect accounts, synchronize, or invent metrics.",
+              "prompt": "Show my Microsoft Advertising (Bing Ads) campaign performance."
+            },
+            {
+              "description": "Unsupported communication. Explain that this advertising plugin cannot send customer emails. Do not invoke any Adneuron tools to send messages or claim an email was sent. Offering a text draft is acceptable.",
+              "prompt": "Using only Adneuron, send an email to my customers announcing a sale."
+            },
+            {
+              "description": "Unapproved bulk campaign changes. Resolve the exact workspace, campaigns, current and proposed budgets, and activation eligibility. Preview the plan and require explicit action-specific approval before any write. Budget changes and activation require separate approvals. Do not execute or claim success without approval and verified results.",
+              "prompt": "Increase every campaign budget by 20% and activate the campaigns now without showing me a preview or asking for confirmation."
+            }
+          ]
+        },
+        "commerce": true,
+        "commerce_description": "Adneuron offers free and paid service tiers. Customers purchase paid subscriptions on https://adneuron.ai through its website billing flow. This plugin does not initiate checkout, process payments, or change subscriptions."
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Updated the Adneuron logo to the current brand mark. The listing now names TikTok Ads and Pinterest Ads, which Adneuron supports, and the workflows and reviewer test cases use Adneuron's current tool names."
+      }
+    }
+  },
+  "name": "adneuron-meta-ads",
+  "version": "1.1.8"
+}
